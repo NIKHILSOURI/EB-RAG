@@ -1,0 +1,88 @@
+# HotpotQA — Baseline 1: dense retrieval only.
+# Artifacts: results/hotpotqa/dense/
+seed: 42
+
+paths:
+  data_dir: data
+  artifacts_dir: results/hotpotqa/dense
+
+dataset:
+  name: hotpotqa
+  source_path: data/HotpotQA/hotpot_dev_distractor_v1.json
+  max_samples: 2000
+
+chunking:
+  chunk_size: 512
+  overlap: 50
+  tokenizer_model_name: sentence-transformers/all-MiniLM-L6-v2
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 16
+
+index:
+  top_n: 10
+
+retrieval:
+  top_k: 10
+
+evaluation:
+  max_queries: null
+  ks: [1, 3, 5, 10]
+  compute_hit_rate: true
+  compute_faithfulness: false
+  faithfulness_mode: lexical
+  compute_hotpot_support: true
+
+reporting:
+  report_dir: reports
+  run_name: hotpot_dense_baseline
+
+projection:
+  head_type: mlp
+  hidden_dim: 256
+  output_dim: null
+  dropout: 0.1
+  train:
+    loss: infonce
+    margin: 0.2
+    temperature: 0.07
+    epochs: 5
+    lr: 0.001
+    batch_size: 8
+    num_negatives: 7
+    candidate_pool: 50
+    weight_decay: 0.01
+    checkpoint_subdir: projection
+  inference:
+    enabled: false
+    checkpoint_path: results/hotpotqa/dense/projection/best.pt
+    rerank_pool: 50
+
+quantum:
+  enabled: false
+  epsilon: 1.0e-8
+  ablation: null
+  use_projection: true
+  similarity: quantum
+  hidden_dim: 256
+  output_dim: null
+  dropout: 0.1
+  checkpoint_path: null
+  rerank_pool: null
+
+generation:
+  backend: ollama
+  ollama_base_url: http://127.0.0.1:11434
+  ollama_model: llama3.2:3b
+  ollama_timeout_s: 120
+  ollama_retries: 2
+  ollama_retry_backoff_s: 2
+  max_new_tokens: 200
+  system_instruction: "You are a precise question-answering assistant. Answer using only the information in the provided context. Be concise."
+  answer_instruction: "Based on the context above, answer the question in as few words as possible."
+
+experiment:
+  output_subdir: runs/run
+  max_queries: null
+  parallel_workers: 2

@@ -1,0 +1,68 @@
+[
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.97025,
+    "MRR@10": 0.8981924603174599,
+    "nDCG@10": 0.9152565969178895,
+    "Precision@10": 0.09724999999999662,
+    "HitRate@10": 0.9725,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.9485,
+    "MRR@10": 0.8534668650793648,
+    "nDCG@10": 0.8763143593759944,
+    "Precision@10": 0.09504999999999675,
+    "HitRate@10": 0.9505,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.97025,
+    "MRR@10": 0.8974904761904758,
+    "nDCG@10": 0.9147312481042816,
+    "Precision@10": 0.09724999999999662,
+    "HitRate@10": 0.9725,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.97325,
+    "MRR@10": 0.8972980158730156,
+    "nDCG@10": 0.9153338697496574,
+    "Precision@10": 0.0975499999999966,
+    "HitRate@10": 0.9755,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.97125,
+    "MRR@10": 0.9010474206349203,
+    "nDCG@10": 0.9176295686934041,
+    "Precision@10": 0.0973499999999966,
+    "HitRate@10": 0.9735,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "Recall@10": 0.97025,
+    "MRR@10": 0.8989182539682535,
+    "nDCG@10": 0.9158057525901447,
+    "Precision@10": 0.09724999999999662,
+    "HitRate@10": 0.9725,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  }
+]

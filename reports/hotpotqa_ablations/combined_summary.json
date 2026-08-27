@@ -1,0 +1,72 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8652071428571422,
+    "nDCG@10": 0.7381746770074122,
+    "EM": 0.331,
+    "F1": 0.4747580504740483,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.74475,
+    "MRR@10": 0.8286807539682535,
+    "nDCG@10": 0.6881977263045708,
+    "EM": 0.3015,
+    "F1": 0.4335138251597477,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79275,
+    "MRR@10": 0.8659321428571423,
+    "nDCG@10": 0.7388936683827331,
+    "EM": 0.3375,
+    "F1": 0.4856004373739606,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79825,
+    "MRR@10": 0.8636952380952373,
+    "nDCG@10": 0.7403105948702358,
+    "EM": 0.334,
+    "F1": 0.48115846642146737,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.794,
+    "MRR@10": 0.8652817460317455,
+    "nDCG@10": 0.739752339079312,
+    "EM": 0.3345,
+    "F1": 0.4814813583311089,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79325,
+    "MRR@10": 0.866937301587301,
+    "nDCG@10": 0.7399251069677394,
+    "EM": 0.326,
+    "F1": 0.46883599512532664,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8656607142857138,
+    "nDCG@10": 0.7381211365027759,
+    "EM": 0.3295,
+    "F1": 0.4775582378623545,
+    "Faithfulness": null
+  }
+]

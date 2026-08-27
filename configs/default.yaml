@@ -1,0 +1,99 @@
+# Default Q-RAG Phase 1 configuration (paths relative to project root unless absolute).
+
+seed: 42
+
+paths:
+  data_dir: data
+  artifacts_dir: artifacts
+
+dataset:
+  name: natural_questions  # natural_questions | hotpotqa
+  # Path to file(s): NQ = JSONL/GLOB; HotpotQA = single JSON from HotpotQA train/dev.
+  source_path: data/natural_questions/sample_nq.jsonl
+  max_samples: 100
+
+chunking:
+  chunk_size: 512
+  overlap: 50
+  # Tokenizer used only for chunk boundaries (should match embedding model family if possible).
+  tokenizer_model_name: sentence-transformers/all-MiniLM-L6-v2
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 16
+
+index:
+  top_n: 10
+
+retrieval:
+  top_k: 10
+
+evaluation:
+  max_queries: null  # null = all loaded queries
+  ks: [1, 3, 5, 10]  # retrieval / context metrics at these cutoffs (also uses retrieval.top_k)
+  compute_precision_at_k: true
+  compute_hit_rate: true
+  compute_context_metrics: true
+  compute_faithfulness: true
+  faithfulness_mode: lexical  # lexical | llm_judge (judge disabled unless you wire a callable)
+  compute_hotpot_support: true
+  save_per_query: true
+  save_csv: true
+  save_json: true
+  save_markdown: true
+  save_latex: false
+
+reporting:
+  report_dir: artifacts/reports
+  run_name: null
+  include_runtime_metrics: true
+  include_qualitative_examples: true
+  num_qualitative_examples: 20
+
+projection:
+  head_type: mlp  # linear | mlp
+  hidden_dim: 256
+  output_dim: null  # null = same as encoder dim
+  dropout: 0.1
+  train:
+    loss: infonce  # triplet | infonce
+    margin: 0.2
+    temperature: 0.07
+    epochs: 5
+    lr: 0.001
+    batch_size: 8
+    num_negatives: 7
+    candidate_pool: 50
+    weight_decay: 0.01
+    checkpoint_subdir: projection
+  inference:
+    enabled: false
+    checkpoint_path: artifacts/projection/best.pt
+    rerank_pool: 50
+
+# Quantum-inspired reranking (second stage only). If enabled, overrides classical projection rerank.
+quantum:
+  enabled: false
+  epsilon: 1.0e-8
+  # Optional preset: no_projection | projection_cosine | projection_quantum | full
+  ablation: null
+  use_projection: true
+  similarity: quantum  # quantum (dot^2) | cosine (dot)
+  hidden_dim: 256
+  output_dim: null  # null = encoder dim when using random MLP; checkpoint defines dims when loaded
+  dropout: 0.1
+  checkpoint_path: null  # null = fall back to projection.inference.checkpoint_path when use_projection
+  rerank_pool: null  # null = use projection.inference.rerank_pool
+
+# LLM for answer generation (model names are configurable; not hardcoded in code).
+generation:
+  backend: ollama
+  ollama_base_url: http://127.0.0.1:11434
+  ollama_model: qwen2.5:1.5b-instruct
+  max_new_tokens: 128
+
+# Full RAG experiment outputs (results.jsonl + summary.json).
+experiment:
+  output_subdir: experiments/latest
+  max_queries: null  # null = all queries (after evaluation.max_queries)
+  parallel_workers: 4  # run-experiment threads (generation overlaps; retrieval uses an internal lock)

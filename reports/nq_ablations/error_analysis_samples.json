@@ -1,0 +1,602 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "There is no mention of the Powerball numbers being drawn in 2016."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "I couldn't find the answer to this question in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "None, it's a film."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-58eff4757e1d6cc7-18",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "bridge on the river kwai fact or fiction",
+    "Answer": "Fact."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-1cdaad65e54ad4fd-28",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "where was life or something like it filmed",
+    "Answer": "Hardwick, New Jersey; British Columbia, Canada; and Iraq."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-81d0fe2a90e13b83-35",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when does brennan get pregnant the first time",
+    "Answer": "It is not specified exactly when Brennan gets pregnant for the first time."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-c2db75702d628d72-39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays claire underwood's mom on house of cards",
+    "Answer": "There is no mention of Claire Underwood's mom in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-0c9e7902f8159d65-46",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when did the nissan armada body style change",
+    "Answer": "2014."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-59bb44ebd23434c5-48",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "the number on kiss me thru the phone",
+    "Answer": "678-999-8212."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2c6efa42a2104209-0",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "which is the most common use of opt-in e-mail marketing",
+    "Answer": "Informed."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "There is no information about the Powerball numbers being pulled in 2016."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "I couldn't find any information on box lacrosse teams in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "Anthony Perkins."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-efba914f18b0c1d6-15",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when did usa start driving on the right",
+    "Answer": "The exact date is not provided in the context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-58eff4757e1d6cc7-18",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "bridge on the river kwai fact or fiction",
+    "Answer": "Fact."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-e51ff036a43f8d86-25",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who sold manhattan to the dutch in 1626",
+    "Answer": "None, according to passage [1]."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-81d0fe2a90e13b83-35",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when does brennan get pregnant the first time",
+    "Answer": "It is not mentioned in the context that Brennan gets pregnant the first time."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-c2db75702d628d72-39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays claire underwood's mom on house of cards",
+    "Answer": "There is no mention of Claire Underwood's mom in the context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2c6efa42a2104209-0",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "which is the most common use of opt-in e-mail marketing",
+    "Answer": "Informed consent of the recipient."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "Not specified."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "I don't see any information about box lacrosse."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "Jon Bernthal"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-58eff4757e1d6cc7-18",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "bridge on the river kwai fact or fiction",
+    "Answer": "Fact."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-e51ff036a43f8d86-25",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who sold manhattan to the dutch in 1626",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-1cdaad65e54ad4fd-28",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "where was life or something like it filmed",
+    "Answer": "New Jersey and California."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-c2db75702d628d72-39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays claire underwood's mom on house of cards",
+    "Answer": "The answer is not explicitly stated in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-da2bdd2c150220b2-40",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who won the all ireland football final 2017",
+    "Answer": "There is no information about the 2017 All-Ireland Football Final winner in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "Not mentioned."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "Not mentioned."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "Anthony Perkins."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-da2bdd2c150220b2-40",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who won the all ireland football final 2017",
+    "Answer": "Not mentioned."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-59bb44ebd23434c5-48",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "the number on kiss me thru the phone",
+    "Answer": "678-999-8212"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-383b66fef426fd08-49",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when does the regular football season start for nfl",
+    "Answer": "October 2018."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-40b5a61bedf73010-59",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who was president of the united states in 1938",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-804c4c430a518fbe-62",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "vince carter career high points in a game",
+    "Answer": "Not found."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-ac5ac84f8cd386a5-65",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "an idiopathic condition associated with asprin treatment during certain viral infections",
+    "Answer": "Rabies."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "There is no information about the Powerball numbers being pulled in 2016."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "Not mentioned."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "Mandy Patinkin."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-efba914f18b0c1d6-15",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when did usa start driving on the right",
+    "Answer": "Rht, but it changed to left in 1973 (no mention of 1973 in the provided context)."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-3d31462a3b4fbc42-32",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "where does the term petty officer come from",
+    "Answer": "The term \"petty officer\" derives from the French \"petit\", meaning \"small\"."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-c2db75702d628d72-39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays claire underwood's mom on house of cards",
+    "Answer": "There is no information about Claire Underwood's mother in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-da2bdd2c150220b2-40",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who won the all ireland football final 2017",
+    "Answer": "Kenny."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-59bb44ebd23434c5-48",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "the number on kiss me thru the phone",
+    "Answer": "678-999-8212."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-383b66fef426fd08-49",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when does the regular football season start for nfl",
+    "Answer": "October 2018."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-04566fb9b112e67a-1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how i.met your mother who is the mother",
+    "Answer": "Cristina Milita"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-b197d3d768dc4f35-8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when do they pull the powerball numbers 2016",
+    "Answer": "There is no information about the Powerball numbers being pulled in 2016."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-2affcacd0e4fb53c-11",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "how many players on a box lacrosse team",
+    "Answer": "I don't see any information about box lacrosse teams."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-eda9592f629195e2-14",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays norman bates in the tv show",
+    "Answer": "There is no mention of Norman Bates in the TV show."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-e51ff036a43f8d86-25",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who sold manhattan to the dutch in 1626",
+    "Answer": "Minuit."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-1cdaad65e54ad4fd-28",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "where was life or something like it filmed",
+    "Answer": "New Jersey."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-c2db75702d628d72-39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who plays claire underwood's mom on house of cards",
+    "Answer": "There is no information about Claire Underwood's mom in the provided context."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-da2bdd2c150220b2-40",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "who won the all ireland football final 2017",
+    "Answer": "Arsenal."
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-59bb44ebd23434c5-48",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "the number on kiss me thru the phone",
+    "Answer": "678-999-8212"
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "QueryId": "nq-csv-383b66fef426fd08-49",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": null,
+    "Question": "when does the regular football season start for nfl",
+    "Answer": "October 2018."
+  }
+]

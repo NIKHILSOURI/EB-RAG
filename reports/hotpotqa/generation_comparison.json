@@ -1,0 +1,32 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3025,
+    "F1": 0.4341143995877016,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.326,
+    "F1": 0.4719259894434557,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15579999999999677,
+    "ContextRecall": 0.779,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.331,
+    "F1": 0.4747580504740483,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15829999999999672,
+    "ContextRecall": 0.7915,
+    "QueriesWithReferences": 2000
+  }
+]

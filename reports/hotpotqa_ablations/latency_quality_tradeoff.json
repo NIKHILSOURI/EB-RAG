@@ -1,0 +1,65 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.7915,
+    "EM": 0.331,
+    "F1": 0.4747580504740483,
+    "AvgTotalMs": 1360.1810487494176,
+    "F1_over_log(1+LatencyMs)": 0.0657914278934753
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.74475,
+    "EM": 0.3015,
+    "F1": 0.4335138251597477,
+    "AvgTotalMs": 1445.2556293998257,
+    "F1_over_log(1+LatencyMs)": 0.059575336208932184
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79275,
+    "EM": 0.3375,
+    "F1": 0.4856004373739606,
+    "AvgTotalMs": 1417.342439049769,
+    "F1_over_log(1+LatencyMs)": 0.06691251194570616
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79825,
+    "EM": 0.334,
+    "F1": 0.48115846642146737,
+    "AvgTotalMs": 1416.7004681501403,
+    "F1_over_log(1+LatencyMs)": 0.06630457410556052
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.794,
+    "EM": 0.3345,
+    "F1": 0.4814813583311089,
+    "AvgTotalMs": 1333.7792342498383,
+    "F1_over_log(1+LatencyMs)": 0.0669047371151812
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.79325,
+    "EM": 0.326,
+    "F1": 0.46883599512532664,
+    "AvgTotalMs": 1333.9581477998424,
+    "F1_over_log(1+LatencyMs)": 0.06514637435980346
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.7915,
+    "EM": 0.3295,
+    "F1": 0.4775582378623545,
+    "AvgTotalMs": 1757.0748997006128,
+    "F1_over_log(1+LatencyMs)": 0.06391325695832424
+  }
+]

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Datasets and generated artifacts (not tracked)
+data/
+results/
+artifacts/
+tmp_configs/
+
+# Paper / writeup (not part of this repo)
+DOC/
+paper/
+ieee.md
+IEEE_COMMANDS.md
+commands.md
+results.md
+step2.md
+
+# OS
+.DS_Store
+Thumbs.db

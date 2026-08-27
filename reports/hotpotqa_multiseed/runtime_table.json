@@ -1,0 +1,167 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 13.95045184942137,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1448.9119906002604,
+    "TotalWallMs": 2925724.8848993657,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 14.457761249665054,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1474.2105546503576,
+    "TotalWallMs": 2977336.631800052,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 18.889529549705912,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1865.5375878001205,
+    "TotalWallMs": 3768854.2346996516,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 14.740411049846443,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1393.186383500062,
+    "TotalWallMs": 2815853.589099817,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 18.59863744964241,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1935.2903776496714,
+    "TotalWallMs": 3907778.0301986104,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 21.260372100005043,
+    "AvgRerankMs": 2.0159828998585,
+    "AvgGenerationMs": 2142.5841773000566,
+    "TotalWallMs": 4327689.098800137,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 16.537274651389453,
+    "AvgRerankMs": 1.606674100679811,
+    "AvgGenerationMs": 1953.1582094500332,
+    "TotalWallMs": 3939390.968202851,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 15.83939995036053,
+    "AvgRerankMs": 1.5752774502616376,
+    "AvgGenerationMs": 2001.197807850203,
+    "TotalWallMs": 4034074.415601122,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 16.915170299711463,
+    "AvgRerankMs": 1.6470269500059658,
+    "AvgGenerationMs": 1340.1656664500688,
+    "TotalWallMs": 2714161.67349956,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 16.96323734993348,
+    "AvgRerankMs": 1.6884914499678416,
+    "AvgGenerationMs": 1975.9739716498611,
+    "TotalWallMs": 3985874.417999586,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.61406755063217,
+    "AvgRerankMs": 8.360486600548029,
+    "AvgGenerationMs": 1807.4597809500135,
+    "TotalWallMs": 3662147.697001296,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.094121700240066,
+    "AvgRerankMs": 8.084817150011077,
+    "AvgGenerationMs": 2071.3357974498217,
+    "TotalWallMs": 4188859.8383001154,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 25.48731114868133,
+    "AvgRerankMs": 8.969779599181493,
+    "AvgGenerationMs": 2218.212144949869,
+    "TotalWallMs": 4487398.912197101,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.184913899611274,
+    "AvgRerankMs": 8.02839969998604,
+    "AvgGenerationMs": 1336.9961348498064,
+    "TotalWallMs": 2720362.097498848,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.238427749442053,
+    "AvgRerankMs": 8.165872649900848,
+    "AvgGenerationMs": 2074.0587348004788,
+    "TotalWallMs": 4194594.325099836,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  }
+]

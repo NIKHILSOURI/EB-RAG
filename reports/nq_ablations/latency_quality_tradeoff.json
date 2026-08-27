@@ -1,0 +1,56 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97025,
+    "EM": 0.3225,
+    "F1": 0.5459340173990118,
+    "AvgTotalMs": 1830.6839622999166,
+    "F1_over_log(1+LatencyMs)": 0.07266533606861722
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.9485,
+    "EM": 0.3265,
+    "F1": 0.5430821924850178,
+    "AvgTotalMs": 1529.0131757000743,
+    "F1_over_log(1+LatencyMs)": 0.0740597095702591
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97025,
+    "EM": 0.3365,
+    "F1": 0.5496433343064532,
+    "AvgTotalMs": 1746.732084900101,
+    "F1_over_log(1+LatencyMs)": 0.07361878733912768
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97325,
+    "EM": 0.3315,
+    "F1": 0.5519789658997636,
+    "AvgTotalMs": 1762.1550506500412,
+    "F1_over_log(1+LatencyMs)": 0.0738447217240524
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97125,
+    "EM": 0.326,
+    "F1": 0.5458082752404916,
+    "AvgTotalMs": 1678.9880289497537,
+    "F1_over_log(1+LatencyMs)": 0.07349426949370229
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97025,
+    "EM": 0.3255,
+    "F1": 0.5420899102382045,
+    "AvgTotalMs": 1553.0891131494873,
+    "F1_over_log(1+LatencyMs)": 0.0737673298354352
+  }
+]

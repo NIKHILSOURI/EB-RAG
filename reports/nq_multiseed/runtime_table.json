@@ -1,0 +1,167 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 12.27954439970199,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1518.1146578499154,
+    "TotalWallMs": 3060788.404499241,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 11.62505570029316,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1484.9198660001857,
+    "TotalWallMs": 2993089.8434009515,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 11.791577200245229,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1546.223237199781,
+    "TotalWallMs": 3116029.628800056,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 10.196824099992227,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1864.1937053498839,
+    "TotalWallMs": 3748781.0588997486,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 14.334370349853998,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1569.0274989001318,
+    "TotalWallMs": 3166723.738499985,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 14.465345549455378,
+    "AvgRerankMs": 1.508466600382235,
+    "AvgGenerationMs": 1686.9192020499581,
+    "TotalWallMs": 3402769.095198836,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 13.839918849247624,
+    "AvgRerankMs": 1.4166183498018654,
+    "AvgGenerationMs": 1727.6529549498377,
+    "TotalWallMs": 3482985.7475981694,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 13.162660099274945,
+    "AvgRerankMs": 1.350119199429173,
+    "AvgGenerationMs": 1601.026955550171,
+    "TotalWallMs": 3228379.2312988965,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 13.092037850401539,
+    "AvgRerankMs": 1.3485036002239212,
+    "AvgGenerationMs": 1523.7239640000687,
+    "TotalWallMs": 3073632.003700945,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 12.975869250833057,
+    "AvgRerankMs": 1.3450268503511325,
+    "AvgGenerationMs": 1615.7624809495892,
+    "TotalWallMs": 3257476.700400838,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 18.21634350016393,
+    "AvgRerankMs": 7.144594550161855,
+    "AvgGenerationMs": 1812.4676187997527,
+    "TotalWallMs": 3661367.9245998375,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 20.896832849975908,
+    "AvgRerankMs": 8.292429650289705,
+    "AvgGenerationMs": 1532.4470277501252,
+    "TotalWallMs": 3106687.7212002,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 22.299821500186226,
+    "AvgRerankMs": 8.589627349705552,
+    "AvgGenerationMs": 1618.5610547998976,
+    "TotalWallMs": 3281721.7526001623,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 20.746765449788654,
+    "AvgRerankMs": 8.174405249563279,
+    "AvgGenerationMs": 1614.893981600141,
+    "TotalWallMs": 3271281.4940998536,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "AvgRetrievalMs": 20.45105465015513,
+    "AvgRerankMs": 8.027604000075371,
+    "AvgGenerationMs": 1624.8365697503004,
+    "TotalWallMs": 3290575.248800922,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  }
+]

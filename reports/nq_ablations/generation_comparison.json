@@ -1,0 +1,62 @@
+[
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3225,
+    "F1": 0.5459340173990118,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09724999999999662,
+    "ContextRecall": 0.97025,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3265,
+    "F1": 0.5430821924850178,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09504999999999675,
+    "ContextRecall": 0.9485,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3365,
+    "F1": 0.5496433343064532,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09724999999999662,
+    "ContextRecall": 0.97025,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3315,
+    "F1": 0.5519789658997636,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0975499999999966,
+    "ContextRecall": 0.97325,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.326,
+    "F1": 0.5458082752404916,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0973499999999966,
+    "ContextRecall": 0.97125,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3255,
+    "F1": 0.5420899102382045,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09724999999999662,
+    "ContextRecall": 0.97025,
+    "QueriesWithReferences": 2000
+  }
+]

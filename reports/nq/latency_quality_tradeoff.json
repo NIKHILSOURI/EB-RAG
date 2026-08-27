@@ -1,0 +1,29 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Dense baseline",
+    "Recall@10": 0.9495,
+    "EM": 0.3235,
+    "F1": 0.5406744570019536,
+    "AvgTotalMs": 1874.390529449876,
+    "F1_over_log(1+LatencyMs)": 0.07174010182868493
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Classical projection",
+    "Recall@10": 0.973,
+    "EM": 0.3325,
+    "F1": 0.5471244111167493,
+    "AvgTotalMs": 1536.8160018504702,
+    "F1_over_log(1+LatencyMs)": 0.07455922257235065
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97025,
+    "EM": 0.3225,
+    "F1": 0.5459340173990118,
+    "AvgTotalMs": 1830.6839622999166,
+    "F1_over_log(1+LatencyMs)": 0.07266533606861722
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3225,
+    "F1": 0.5404576681725018,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.319,
+    "F1": 0.5362539497876964,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.319,
+    "F1": 0.5387282170993962,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3235,
+    "F1": 0.5406744570019536,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3245,
+    "F1": 0.5375270945052547,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.315,
+    "F1": 0.5426741712190398,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09534999999999674,
+    "ContextRecall": 0.94975,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3235,
+    "F1": 0.5384162955730786,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09799999999999659,
+    "ContextRecall": 0.976,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3255,
+    "F1": 0.5420968661319678,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09754999999999661,
+    "ContextRecall": 0.97175,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3325,
+    "F1": 0.5471244111167493,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09764999999999661,
+    "ContextRecall": 0.973,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3305,
+    "F1": 0.5506714723802023,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0977999999999966,
+    "ContextRecall": 0.97425,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3225,
+    "F1": 0.5459340173990118,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09724999999999662,
+    "ContextRecall": 0.97025,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3275,
+    "F1": 0.5435324306053875,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0956999999999967,
+    "ContextRecall": 0.955,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.32,
+    "F1": 0.5414217597346896,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09594999999999669,
+    "ContextRecall": 0.95725,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.326,
+    "F1": 0.5439316397702803,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0958999999999967,
+    "ContextRecall": 0.957,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3215,
+    "F1": 0.5387893200012945,
+    "Faithfulness": null,
+    "ContextPrecision": 0.0973499999999966,
+    "ContextRecall": 0.97125,
+    "QueriesWithReferences": 2000
+  }
+]

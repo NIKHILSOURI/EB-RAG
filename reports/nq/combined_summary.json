@@ -1,0 +1,32 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Dense baseline",
+    "Recall@10": 0.9495,
+    "MRR@10": 0.8535863095238091,
+    "nDCG@10": 0.8772151982318864,
+    "EM": 0.3235,
+    "F1": 0.5406744570019536,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Classical projection",
+    "Recall@10": 0.973,
+    "MRR@10": 0.9027577380952377,
+    "nDCG@10": 0.919840134877906,
+    "EM": 0.3325,
+    "F1": 0.5471244111167493,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Recall@10": 0.97025,
+    "MRR@10": 0.8981924603174599,
+    "nDCG@10": 0.9152565969178895,
+    "EM": 0.3225,
+    "F1": 0.5459340173990118,
+    "Faithfulness": null
+  }
+]

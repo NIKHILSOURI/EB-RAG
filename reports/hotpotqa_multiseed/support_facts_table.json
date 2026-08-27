@@ -1,0 +1,122 @@
+[
+  {
+    "Model": "Dense baseline",
+    "SupportPrecision": 0.15498928571428414,
+    "SupportRecall": 0.7455,
+    "SupportF1": 0.2563794733044739,
+    "AnswerEM": 0.2985,
+    "AnswerF1": 0.43509488060230167
+  },
+  {
+    "Model": "Dense baseline",
+    "SupportPrecision": 0.15498928571428414,
+    "SupportRecall": 0.7455,
+    "SupportF1": 0.2563794733044739,
+    "AnswerEM": 0.2995,
+    "AnswerF1": 0.4372869486060037
+  },
+  {
+    "Model": "Dense baseline",
+    "SupportPrecision": 0.15498928571428414,
+    "SupportRecall": 0.7455,
+    "SupportF1": 0.2563794733044739,
+    "AnswerEM": 0.2905,
+    "AnswerF1": 0.42569341773917524
+  },
+  {
+    "Model": "Dense baseline",
+    "SupportPrecision": 0.15498928571428414,
+    "SupportRecall": 0.7455,
+    "SupportF1": 0.2563794733044739,
+    "AnswerEM": 0.3025,
+    "AnswerF1": 0.4341143995877016
+  },
+  {
+    "Model": "Dense baseline",
+    "SupportPrecision": 0.15498928571428414,
+    "SupportRecall": 0.7455,
+    "SupportF1": 0.2563794733044739,
+    "AnswerEM": 0.3,
+    "AnswerF1": 0.43089881296802146
+  },
+  {
+    "Model": "Classical projection",
+    "SupportPrecision": 0.1673400793650769,
+    "SupportRecall": 0.80975,
+    "SupportF1": 0.27713300865800805,
+    "AnswerEM": 0.3525,
+    "AnswerF1": 0.49958938780668877
+  },
+  {
+    "Model": "Classical projection",
+    "SupportPrecision": 0.16835396825396598,
+    "SupportRecall": 0.81375,
+    "SupportF1": 0.27877828282828265,
+    "AnswerEM": 0.354,
+    "AnswerF1": 0.5016876613203188
+  },
+  {
+    "Model": "Classical projection",
+    "SupportPrecision": 0.16091984126983927,
+    "SupportRecall": 0.778,
+    "SupportF1": 0.266480735930736,
+    "AnswerEM": 0.3245,
+    "AnswerF1": 0.4649134906425951
+  },
+  {
+    "Model": "Classical projection",
+    "SupportPrecision": 0.16155178571428375,
+    "SupportRecall": 0.779,
+    "SupportF1": 0.26737023809523774,
+    "AnswerEM": 0.326,
+    "AnswerF1": 0.4719259894434557
+  },
+  {
+    "Model": "Classical projection",
+    "SupportPrecision": 0.16116210317460128,
+    "SupportRecall": 0.78025,
+    "SupportF1": 0.266962121212121,
+    "AnswerEM": 0.3325,
+    "AnswerF1": 0.47390532218
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "SupportPrecision": 0.16472361111110875,
+    "SupportRecall": 0.79525,
+    "SupportF1": 0.27267745310245245,
+    "AnswerEM": 0.337,
+    "AnswerF1": 0.47895673201116823
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "SupportPrecision": 0.17542797619047368,
+    "SupportRecall": 0.84675,
+    "SupportF1": 0.29039000721500763,
+    "AnswerEM": 0.363,
+    "AnswerF1": 0.5138219103341128
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "SupportPrecision": 0.17364404761904517,
+    "SupportRecall": 0.8375,
+    "SupportF1": 0.2873886363636367,
+    "AnswerEM": 0.3605,
+    "AnswerF1": 0.5143270480576793
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "SupportPrecision": 0.16432420634920403,
+    "SupportRecall": 0.79225,
+    "SupportF1": 0.27194740259740213,
+    "AnswerEM": 0.331,
+    "AnswerF1": 0.4747580504740483
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "SupportPrecision": 0.16515892857142653,
+    "SupportRecall": 0.7965,
+    "SupportF1": 0.27334646464646445,
+    "AnswerEM": 0.3415,
+    "AnswerF1": 0.4851844993000654
+  }
+]

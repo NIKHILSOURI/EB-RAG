@@ -1,0 +1,32 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3235,
+    "F1": 0.5406744570019536,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09529999999999675,
+    "ContextRecall": 0.9495,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3325,
+    "F1": 0.5471244111167493,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09764999999999661,
+    "ContextRecall": 0.973,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "Natural Questions",
+    "ExactMatch": 0.3225,
+    "F1": 0.5459340173990118,
+    "Faithfulness": null,
+    "ContextPrecision": 0.09724999999999662,
+    "ContextRecall": 0.97025,
+    "QueriesWithReferences": 2000
+  }
+]

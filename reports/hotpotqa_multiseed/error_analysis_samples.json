@@ -1,0 +1,1502 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, Ed Wood was American, no Scott Derrickson mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "There is no information about the woman who portrayed Corliss Archer holding a government position."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a87ab905542996e4f3088c1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "Answer": "1,400."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is an American rock band, but For Against is not mentioned in the context as being from the United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of Arnold Schwarzenegger in the context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes, Random House Tower has an apartment complex and 888 7th Avenue has office space."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1945-1969"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "Hockey East."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a87ab905542996e4f3088c1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "Answer": "1,400."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is an American rock band, but the band \"For Against\" is not mentioned in the context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of Guns N' Roses performing a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective in the provided context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1993-2013"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "Kansas."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a87ab905542996e4f3088c1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "Answer": "1,400."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of a movie starring Arnold Schwarzenegger as a former New York Police detective."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "Sir Alex Ferguson, 1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States (population not specified)"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon, 1969-1975"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no information about Guns N' Roses performing a promo for a movie starring Arnold Schwarzenegger."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "Sir Alex Ferguson, 1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1975)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8133725542995ce29dcbdb",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+    "Answer": "Neither."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "No information is provided about the woman who portrayed Corliss Archer's government position."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a87ab905542996e4f3088c1",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "Answer": "1,400."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is an American rock band, but there is no information about For Against."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "No mention of this in the provided context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.0,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, Ned Scott (American) and Ed Wood (American) were of the same nationality."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8e3ea95542995a26add48d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "Answer": "None, the director is Adriana Trigiani."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of Arnold Schwarzenegger in the provided context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States, 618,000."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae6050f55429929b0807a5e",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "Answer": "Miles \"Tails\" Prower."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8e3ea95542995a26add48d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "Answer": "Virginia."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Mortom (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "1987"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "1981-1989."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, there is no mention of Scott Derrickson."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of Arnold Schwarzenegger in the provided context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-1994."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "Kansas."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "America East."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon administration (1971-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, not mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "There is no information about the woman who portrayed Corliss Archer in the film Kiss and Tell holding a government position."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.0,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "No information is provided about Guns N' Roses performing a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "10 million."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "America East."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "The Isight iMac G5."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None, the film was a comedy."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is from Illinois."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "None"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1994-2003."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8133725542995ce29dcbdb",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+    "Answer": "Henry Roth."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae6050f55429929b0807a5e",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "Answer": "Dr. Robotnik"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, Ed Wood was American, and Scott Derrickson is not mentioned in the context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "United States Ambassador."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no information about Guns N Roses performing a promo for a movie starring Arnold Schwarzenegger."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "Sir Alex Ferguson (1986-2013)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "Kansas"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1975)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8133725542995ce29dcbdb",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+    "Answer": "Neither, they were both British."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae6050f55429929b0807a5e",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "Answer": "Dr. Robotnik."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "Front Row Media Program."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "United States Ambassador."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "1988"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae6050f55429929b0807a5e",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "Answer": "Dr. Robotnik"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "Front Row."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "Ambassador to Ghana."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon administration (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "The ISIGHT IMAC G5."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adf37a95542995ec70e8f97",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The 2011\u201312 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+    "Answer": "1882"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5abc0a5d5542993f40c73c64",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5abf63f15542997ec76fd3ea",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+    "Answer": "1923."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born Oct 8, 1970)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is not from the United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of a movie starring Arnold Schwarzenegger as a former New York Police detective."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1912-1924."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "Kansas."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae7a8175542993210983ed8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+    "Answer": "Eduardo Troconis"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, Ed Wood was American."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of Arnold Schwarzenegger in the context."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1903-1912."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae6050f55429929b0807a5e",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "Answer": "Dr. Robotnik"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "The iSight iMac G5."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae2070a5542994d89d5b313",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",
+    "Answer": "Wolf Alice."
+  }
+]

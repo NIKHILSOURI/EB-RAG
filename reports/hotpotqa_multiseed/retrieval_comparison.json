@@ -1,0 +1,167 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "Precision@10": 0.14904999999999693,
+    "HitRate@10": 0.962,
+    "CandidatePoolN": 50,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "Precision@10": 0.14904999999999693,
+    "HitRate@10": 0.962,
+    "CandidatePoolN": 50,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "Precision@10": 0.14904999999999693,
+    "HitRate@10": 0.962,
+    "CandidatePoolN": 50,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "Precision@10": 0.14904999999999693,
+    "HitRate@10": 0.962,
+    "CandidatePoolN": 50,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "Precision@10": 0.14904999999999693,
+    "HitRate@10": 0.962,
+    "CandidatePoolN": 50,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.8095,
+    "MRR@10": 0.9009184523809521,
+    "nDCG@10": 0.7715757573675589,
+    "Precision@10": 0.16189999999999669,
+    "HitRate@10": 0.982,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.8135,
+    "MRR@10": 0.9155251984126979,
+    "nDCG@10": 0.7859889369519953,
+    "Precision@10": 0.16269999999999674,
+    "HitRate@10": 0.984,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.77775,
+    "MRR@10": 0.8471283730158724,
+    "nDCG@10": 0.7215806984764692,
+    "Precision@10": 0.15554999999999677,
+    "HitRate@10": 0.965,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.779,
+    "MRR@10": 0.8571573412698409,
+    "nDCG@10": 0.7273426266248723,
+    "Precision@10": 0.15579999999999677,
+    "HitRate@10": 0.964,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.77975,
+    "MRR@10": 0.8559359126984122,
+    "nDCG@10": 0.7255027465206273,
+    "Precision@10": 0.15594999999999679,
+    "HitRate@10": 0.9705,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.7945,
+    "MRR@10": 0.8658509920634916,
+    "nDCG@10": 0.7375758632907699,
+    "Precision@10": 0.15889999999999677,
+    "HitRate@10": 0.978,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.84675,
+    "MRR@10": 0.9433089285714285,
+    "nDCG@10": 0.8272392751904607,
+    "Precision@10": 0.16934999999999623,
+    "HitRate@10": 0.99,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.8375,
+    "MRR@10": 0.913732341269841,
+    "nDCG@10": 0.7987097766110036,
+    "Precision@10": 0.1674999999999962,
+    "HitRate@10": 0.9865,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8652071428571422,
+    "nDCG@10": 0.7381746770074122,
+    "Precision@10": 0.15829999999999672,
+    "HitRate@10": 0.974,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.7965,
+    "MRR@10": 0.8663503968253966,
+    "nDCG@10": 0.7405178519152023,
+    "Precision@10": 0.15929999999999675,
+    "HitRate@10": 0.977,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  }
+]

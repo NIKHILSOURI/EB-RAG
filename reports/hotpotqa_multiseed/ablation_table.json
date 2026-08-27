@@ -1,0 +1,152 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_dense_baseline",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "EM": 0.2985,
+    "F1": 0.43509488060230167,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_dense_baseline",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "EM": 0.2995,
+    "F1": 0.4372869486060037,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_dense_baseline",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "EM": 0.2905,
+    "F1": 0.42569341773917524,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_dense_baseline",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "EM": 0.3025,
+    "F1": 0.4341143995877016,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_dense_baseline",
+    "Recall@10": 0.74525,
+    "MRR@10": 0.8352845238095234,
+    "nDCG@10": 0.6916159571955278,
+    "EM": 0.3,
+    "F1": 0.43089881296802146,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_classical_projection",
+    "Recall@10": 0.8095,
+    "MRR@10": 0.9009184523809521,
+    "nDCG@10": 0.7715757573675589,
+    "EM": 0.3525,
+    "F1": 0.49958938780668877,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_classical_projection",
+    "Recall@10": 0.8135,
+    "MRR@10": 0.9155251984126979,
+    "nDCG@10": 0.7859889369519953,
+    "EM": 0.354,
+    "F1": 0.5016876613203188,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_classical_projection",
+    "Recall@10": 0.77775,
+    "MRR@10": 0.8471283730158724,
+    "nDCG@10": 0.7215806984764692,
+    "EM": 0.3245,
+    "F1": 0.4649134906425951,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_classical_projection",
+    "Recall@10": 0.779,
+    "MRR@10": 0.8571573412698409,
+    "nDCG@10": 0.7273426266248723,
+    "EM": 0.326,
+    "F1": 0.4719259894434557,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_classical_projection",
+    "Recall@10": 0.77975,
+    "MRR@10": 0.8559359126984122,
+    "nDCG@10": 0.7255027465206273,
+    "EM": 0.3325,
+    "F1": 0.47390532218,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_quantum_projection",
+    "Recall@10": 0.7945,
+    "MRR@10": 0.8658509920634916,
+    "nDCG@10": 0.7375758632907699,
+    "EM": 0.337,
+    "F1": 0.47895673201116823,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_quantum_projection",
+    "Recall@10": 0.84675,
+    "MRR@10": 0.9433089285714285,
+    "nDCG@10": 0.8272392751904607,
+    "EM": 0.363,
+    "F1": 0.5138219103341128,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_quantum_projection",
+    "Recall@10": 0.8375,
+    "MRR@10": 0.913732341269841,
+    "nDCG@10": 0.7987097766110036,
+    "EM": 0.3605,
+    "F1": 0.5143270480576793,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_quantum_projection",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8652071428571422,
+    "nDCG@10": 0.7381746770074122,
+    "EM": 0.331,
+    "F1": 0.4747580504740483,
+    "Faithfulness": null
+  },
+  {
+    "Dataset": "HotpotQA",
+    "AblationName": "hotpot_quantum_projection",
+    "Recall@10": 0.7965,
+    "MRR@10": 0.8663503968253966,
+    "nDCG@10": 0.7405178519152023,
+    "EM": 0.3415,
+    "F1": 0.4851844993000654,
+    "Faithfulness": null
+  }
+]

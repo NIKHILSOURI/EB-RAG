@@ -1,0 +1,42 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Classical projection",
+    "Baseline": "Dense baseline",
+    "Metric": "EM",
+    "DeltaMean": 0.009,
+    "PValue": 0.2718,
+    "Significant@0.05": false,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Classical projection",
+    "Baseline": "Dense baseline",
+    "Metric": "F1",
+    "DeltaMean": 0.006449954114795144,
+    "PValue": 0.363,
+    "Significant@0.05": false,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Baseline": "Dense baseline",
+    "Metric": "EM",
+    "DeltaMean": -0.001,
+    "PValue": 0.9406,
+    "Significant@0.05": false,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Baseline": "Dense baseline",
+    "Metric": "F1",
+    "DeltaMean": 0.005259560397058555,
+    "PValue": 0.437,
+    "Significant@0.05": false,
+    "NPairedQueries": 2000
+  }
+]

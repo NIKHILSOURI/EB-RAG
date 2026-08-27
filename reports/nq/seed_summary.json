@@ -1,0 +1,35 @@
+[
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Classical projection",
+    "Seeds": 1,
+    "Recall@10 Mean+-Std [95% CI]": "0.9730 +/- 0.0000 [0.9730, 0.9730]",
+    "MRR@10 Mean+-Std [95% CI]": "0.9028 +/- 0.0000 [0.9028, 0.9028]",
+    "nDCG@10 Mean+-Std [95% CI]": "0.9198 +/- 0.0000 [0.9198, 0.9198]",
+    "EM Mean+-Std [95% CI]": "0.3325 +/- 0.0000 [0.3325, 0.3325]",
+    "F1 Mean+-Std [95% CI]": "0.5471 +/- 0.0000 [0.5471, 0.5471]",
+    "Faithfulness Mean+-Std [95% CI]": null
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "Dense baseline",
+    "Seeds": 1,
+    "Recall@10 Mean+-Std [95% CI]": "0.9495 +/- 0.0000 [0.9495, 0.9495]",
+    "MRR@10 Mean+-Std [95% CI]": "0.8536 +/- 0.0000 [0.8536, 0.8536]",
+    "nDCG@10 Mean+-Std [95% CI]": "0.8772 +/- 0.0000 [0.8772, 0.8772]",
+    "EM Mean+-Std [95% CI]": "0.3235 +/- 0.0000 [0.3235, 0.3235]",
+    "F1 Mean+-Std [95% CI]": "0.5407 +/- 0.0000 [0.5407, 0.5407]",
+    "Faithfulness Mean+-Std [95% CI]": null
+  },
+  {
+    "Dataset": "Natural Questions",
+    "Model": "quantum_dm_rag",
+    "Seeds": 1,
+    "Recall@10 Mean+-Std [95% CI]": "0.9702 +/- 0.0000 [0.9702, 0.9702]",
+    "MRR@10 Mean+-Std [95% CI]": "0.8982 +/- 0.0000 [0.8982, 0.8982]",
+    "nDCG@10 Mean+-Std [95% CI]": "0.9153 +/- 0.0000 [0.9153, 0.9153]",
+    "EM Mean+-Std [95% CI]": "0.3225 +/- 0.0000 [0.3225, 0.3225]",
+    "F1 Mean+-Std [95% CI]": "0.5459 +/- 0.0000 [0.5459, 0.5459]",
+    "Faithfulness Mean+-Std [95% CI]": null
+  }
+]

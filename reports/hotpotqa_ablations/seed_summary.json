@@ -1,0 +1,13 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Seeds": 7,
+    "Recall@10 Mean+-Std [95% CI]": "0.7866 +/- 0.0186 [0.7728, 0.8003]",
+    "MRR@10 Mean+-Std [95% CI]": "0.8602 +/- 0.0139 [0.8499, 0.8705]",
+    "nDCG@10 Mean+-Std [95% CI]": "0.7319 +/- 0.0193 [0.7176, 0.7462]",
+    "EM Mean+-Std [95% CI]": "0.3277 +/- 0.0121 [0.3187, 0.3367]",
+    "F1 Mean+-Std [95% CI]": "0.4718 +/- 0.0177 [0.4587, 0.4850]",
+    "Faithfulness Mean+-Std [95% CI]": null
+  }
+]

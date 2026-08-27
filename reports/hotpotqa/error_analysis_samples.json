@@ -1,0 +1,302 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5adbf0a255429947ff17385a",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no information about Guns N' Roses performing a promo for a movie starring Arnold Schwarzenegger."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "Sir Alex Ferguson, 1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "ECAC."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1975)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Dense baseline",
+    "QueryId": "5a8133725542995ce29dcbdb",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+    "Answer": "Neither."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No, not mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "There is no information about the woman who portrayed Corliss Archer in the film Kiss and Tell holding a government position."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born 1970) is older."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.0,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "No information is provided about Guns N' Roses performing a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1986-2013."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "10 million."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ab3e45655429976abd1bcd4",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "Answer": "America East."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "QueryId": "5adddccd5542997dc7907069",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "Answer": "The Isight iMac G5."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8b57f25542995d1e6f1371",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "Answer": "No."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8c7595554299585d9e36b6",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "Answer": "None mentioned."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a7bbb64554299042af8f7cc",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Who is older, Annie Morton or Terry Richardson?",
+    "Answer": "Annie Morton (born Oct 8, 1970)."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a8db19d5542994ba4e3dd00",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Are Local H and For Against both from the United States?",
+    "Answer": "No, Local H is not from the United States."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab3b0bf5542992ade7c6e39",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "Answer": "There is no mention of a movie starring Arnold Schwarzenegger as a former New York Police detective."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab56e32554299637185c594",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "Answer": "Yes."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ab6d09255429954757d337d",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "Answer": "1912-1924."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5a75e05c55429976ec32bc5f",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "Answer": "Kansas."
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae0d4c9554299603e418468",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 0.5,
+    "Question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "Answer": "Nixon (1969-1974)"
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "QueryId": "5ae7a8175542993210983ed8",
+    "F1": 0.0,
+    "ExactMatch": false,
+    "SupportRecall": 1.0,
+    "Question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+    "Answer": "Eduardo Troconis"
+  }
+]

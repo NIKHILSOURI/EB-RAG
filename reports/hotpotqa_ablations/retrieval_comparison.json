@@ -1,0 +1,79 @@
+[
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8652071428571422,
+    "nDCG@10": 0.7381746770074122,
+    "Precision@10": 0.15829999999999672,
+    "HitRate@10": 0.974,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.74475,
+    "MRR@10": 0.8286807539682535,
+    "nDCG@10": 0.6881977263045708,
+    "Precision@10": 0.1489499999999969,
+    "HitRate@10": 0.958,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.79275,
+    "MRR@10": 0.8659321428571423,
+    "nDCG@10": 0.7388936683827331,
+    "Precision@10": 0.15854999999999675,
+    "HitRate@10": 0.974,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.79825,
+    "MRR@10": 0.8636952380952373,
+    "nDCG@10": 0.7403105948702358,
+    "Precision@10": 0.15964999999999666,
+    "HitRate@10": 0.975,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.794,
+    "MRR@10": 0.8652817460317455,
+    "nDCG@10": 0.739752339079312,
+    "Precision@10": 0.1587999999999967,
+    "HitRate@10": 0.975,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.79325,
+    "MRR@10": 0.866937301587301,
+    "nDCG@10": 0.7399251069677394,
+    "Precision@10": 0.15864999999999665,
+    "HitRate@10": 0.974,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "Recall@10": 0.7915,
+    "MRR@10": 0.8656607142857138,
+    "nDCG@10": 0.7381211365027759,
+    "Precision@10": 0.15829999999999672,
+    "HitRate@10": 0.974,
+    "CandidatePoolN": 100,
+    "FinalTopK": 10
+  }
+]

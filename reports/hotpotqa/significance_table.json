@@ -1,0 +1,42 @@
+[
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "Baseline": "Dense baseline",
+    "Metric": "EM",
+    "DeltaMean": 0.0235,
+    "PValue": 0.0154,
+    "Significant@0.05": true,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "Classical projection",
+    "Baseline": "Dense baseline",
+    "Metric": "F1",
+    "DeltaMean": 0.037811589855754425,
+    "PValue": 0.0,
+    "Significant@0.05": true,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Baseline": "Dense baseline",
+    "Metric": "EM",
+    "DeltaMean": 0.0285,
+    "PValue": 0.0022,
+    "Significant@0.05": true,
+    "NPairedQueries": 2000
+  },
+  {
+    "Dataset": "HotpotQA",
+    "Model": "quantum_dm_rag",
+    "Baseline": "Dense baseline",
+    "Metric": "F1",
+    "DeltaMean": 0.04064365088634694,
+    "PValue": 0.0,
+    "Significant@0.05": true,
+    "NPairedQueries": 2000
+  }
+]

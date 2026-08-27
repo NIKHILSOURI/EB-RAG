@@ -1,0 +1,35 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 14.740411049846443,
+    "AvgRerankMs": 0.0,
+    "AvgGenerationMs": 1393.186383500062,
+    "TotalWallMs": 2815853.589099817,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 16.915170299711463,
+    "AvgRerankMs": 1.6470269500059658,
+    "AvgGenerationMs": 1340.1656664500688,
+    "TotalWallMs": 2714161.67349956,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.184913899611274,
+    "AvgRerankMs": 8.02839969998604,
+    "AvgGenerationMs": 1336.9961348498064,
+    "TotalWallMs": 2720362.097498848,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  }
+]

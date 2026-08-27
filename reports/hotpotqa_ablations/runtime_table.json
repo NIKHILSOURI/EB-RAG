@@ -1,0 +1,79 @@
+[
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 23.184913899611274,
+    "AvgRerankMs": 8.02839969998604,
+    "AvgGenerationMs": 1336.9961348498064,
+    "TotalWallMs": 2720362.097498848,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 19.27626314988447,
+    "AvgRerankMs": 3.2900923502020305,
+    "AvgGenerationMs": 1425.9793662499412,
+    "TotalWallMs": 2890511.258799654,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 24.339757149769866,
+    "AvgRerankMs": 8.483946399894194,
+    "AvgGenerationMs": 1393.002681899999,
+    "TotalWallMs": 2834684.8780995393,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 22.176440550269035,
+    "AvgRerankMs": 6.308387700046296,
+    "AvgGenerationMs": 1394.5240275998713,
+    "TotalWallMs": 2833400.9363002856,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 18.93935279996367,
+    "AvgRerankMs": 4.150240000002668,
+    "AvgGenerationMs": 1314.8398814498746,
+    "TotalWallMs": 2667558.4684996866,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 22.184809900121763,
+    "AvgRerankMs": 7.473244500069995,
+    "AvgGenerationMs": 1311.7733378997207,
+    "TotalWallMs": 2667916.295599687,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "AvgRetrievalMs": 20.305914950746228,
+    "AvgRerankMs": 6.947960950128618,
+    "AvgGenerationMs": 1736.7689847498666,
+    "TotalWallMs": 3514149.799401235,
+    "NumQueries": 2000,
+    "EmbeddingModel": "sentence-transformers/all-MiniLM-L6-v2",
+    "GeneratorModel": "llama3.2:3b"
+  }
+]

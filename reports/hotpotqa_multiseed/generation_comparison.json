@@ -1,0 +1,152 @@
+[
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.2985,
+    "F1": 0.43509488060230167,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.2995,
+    "F1": 0.4372869486060037,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.2905,
+    "F1": 0.42569341773917524,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3025,
+    "F1": 0.4341143995877016,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Dense baseline",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3,
+    "F1": 0.43089881296802146,
+    "Faithfulness": null,
+    "ContextPrecision": 0.14904999999999693,
+    "ContextRecall": 0.74525,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3525,
+    "F1": 0.49958938780668877,
+    "Faithfulness": null,
+    "ContextPrecision": 0.16189999999999669,
+    "ContextRecall": 0.8095,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.354,
+    "F1": 0.5016876613203188,
+    "Faithfulness": null,
+    "ContextPrecision": 0.16269999999999674,
+    "ContextRecall": 0.8135,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3245,
+    "F1": 0.4649134906425951,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15554999999999677,
+    "ContextRecall": 0.77775,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.326,
+    "F1": 0.4719259894434557,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15579999999999677,
+    "ContextRecall": 0.779,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "Classical projection",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3325,
+    "F1": 0.47390532218,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15594999999999679,
+    "ContextRecall": 0.77975,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.337,
+    "F1": 0.47895673201116823,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15889999999999677,
+    "ContextRecall": 0.7945,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.363,
+    "F1": 0.5138219103341128,
+    "Faithfulness": null,
+    "ContextPrecision": 0.16934999999999623,
+    "ContextRecall": 0.84675,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3605,
+    "F1": 0.5143270480576793,
+    "Faithfulness": null,
+    "ContextPrecision": 0.1674999999999962,
+    "ContextRecall": 0.8375,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.331,
+    "F1": 0.4747580504740483,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15829999999999672,
+    "ContextRecall": 0.7915,
+    "QueriesWithReferences": 2000
+  },
+  {
+    "Model": "quantum_dm_rag",
+    "Dataset": "HotpotQA",
+    "ExactMatch": 0.3415,
+    "F1": 0.4851844993000654,
+    "Faithfulness": null,
+    "ContextPrecision": 0.15929999999999675,
+    "ContextRecall": 0.7965,
+    "QueriesWithReferences": 2000
+  }
+]
